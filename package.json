@@ -1,11 +1,11 @@
 {
-  "name": "rss-reader-mcp",
+  "name": "@iflow-mcp/kwp-lab-rss-reader-mcp",
   "version": "1.0.8",
   "description": "MCP server for RSS feed aggregation and article content extraction",
   "main": "build/index.js",
   "module": "./src/index.ts",
   "bin": {
-    "rss-mcp": "./build/index.js"
+    "iflow-mcp_kwp-lab-rss-reader-mcp": "./build/index.js"
   },
   "type": "module",
   "scripts": {
